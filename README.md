@@ -1,0 +1,3 @@
+# untitled-event-story-2020
+
+プロジェクトセカイのイベントストーリー（event_story）アセットのうち、2020年のイベント分を配置するリポジトリ。シナリオデータはMonoBehaviourからJSONで取り出しています。
